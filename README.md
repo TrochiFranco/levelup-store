@@ -77,13 +77,16 @@ npm run dev
 
 Abrir [http://localhost:5173](http://localhost:5173) en el navegador.
 
-### 5. Cargar productos de ejemplo
+### 5. Usuario de prueba (Login)
+
+- **Email:** admin@admin.com
+- **Contraseña:** admin123
+
+### 6. Cargar productos de ejemplo
 
 1. Ir a **Ingresar → Registrate** y crear una cuenta. 
 2. Entrar al panel **Admin**.
 3. Hacer clic en **Cargar ejemplos**.
-
-4. Usuario: Admin@admin.com contraseña: admin123
 
 ## Scripts
 
